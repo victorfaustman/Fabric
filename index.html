@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог тканей</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Каталог тканей</h1>
+
+  <div class="filters">
+    <h3>Фильтры</h3>
+    <div>
+      <strong>Цвет:</strong><br>
+      <label><input type="checkbox" value="бежевый" class="filter color"> Бежевый</label>
+      <label><input type="checkbox" value="серый" class="filter color"> Серый</label>
+      <label><input type="checkbox" value="розовый" class="filter color"> Розовый</label>
+      <label><input type="checkbox" value="чёрный" class="filter color"> Чёрный</label>
+      <label><input type="checkbox" value="многоцветный" class="filter color"> Многоцветный</label>
+    </div>
+    <div>
+      <strong>Рисунок:</strong><br>
+      <label><input type="checkbox" value="однотон" class="filter pattern"> Однотон</label>
+      <label><input type="checkbox" value="клетка" class="filter pattern"> Клетка</label>
+      <label><input type="checkbox" value="твид" class="filter pattern"> Твид</label>
+    </div>
+    <div>
+      <strong>Состав:</strong><br>
+      <label><input type="checkbox" value="шерсть" class="filter comp"> Шерсть</label>
+      <label><input type="checkbox" value="лён" class="filter comp"> Лён</label>
+      <label><input type="checkbox" value="хлопок" class="filter comp"> Хлопок</label>
+      <label><input type="checkbox" value="акрил" class="filter comp"> Акрил</label>
+      <label><input type="checkbox" value="полиэстер" class="filter comp"> Полиэстер</label>
+      <label><input type="checkbox" value="вискоза" class="filter comp"> Вискоза</label>
+    </div>
+  </div>
+
+  <div id="catalog" class="catalog"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
